@@ -1,0 +1,10 @@
+services:
+  openxcom-server:
+    build: .
+    image: openxcom-server
+    restart: unless-stopped
+    ports:
+      - "7777:7777"
+    environment:
+      # how long an empty room waits for its players to come back
+      ROOM_TTL: 30m
