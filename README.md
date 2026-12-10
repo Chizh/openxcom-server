@@ -48,13 +48,19 @@ Without Docker, use Go 1.22 or newer: `go run .`
 
 Both players need the same build of the game with network play.
 
-1. Player 1: **New Battle → Network → Host**. Enter the server address
-   (for example `myserver.example.com:7777`) and pass the room code that
-   appears to your friend. Then pick the mission and buy the X-COM squad.
-2. Player 2: **New Battle → Network → Join**. Enter the same server
-   address and the room code, then buy the alien force.
-3. The battle starts on both computers. At the end of each turn the
-   battle is sent to the opponent, who plays their turn.
+1. Player 1 (X-COM): **New Battle**, pick the mission and terrain, click
+   the player button in the bottom right until it shows **Network**, then
+   **OK**. Enter the server address (for example
+   `myserver.example.com:7777`), press **Host**, buy the X-COM squad and
+   tell your friend the room code shown on the waiting screen.
+2. Player 2 (aliens): **New Battle → Network → OK**, enter the same server
+   address and the room code, press **Join** and buy the alien force.
+3. The battle starts. At the end of each turn the battle is sent to the
+   opponent, who plays their turn. Leaving the battle (abort, or **Leave
+   battle** on the waiting screen) gives the win to the opponent.
+
+To type in a field, click it and press Enter when done. The last server
+and room code are remembered in `network.cfg` in the user folder.
 
 ## Protocol
 
